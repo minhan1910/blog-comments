@@ -1,0 +1,4 @@
+{
+  "origins": ["https://blog.minhankernel.com", "http://localhost:4321"],
+  "defaultCommentOrder": "oldest"
+}
